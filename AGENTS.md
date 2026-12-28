@@ -12,3 +12,4 @@
 3. `PUBLIC_CS` 경로에 `INTERNAL_OPS` 키워드(`OPS-REC-XXXX`, `Soft-Delete`, `QUARANTINE`, `±10%`)가 노출되지 않도록 방어합니다.
 4. 시크릿 키, 토큰, 관리자 비밀번호를 코드나 테스트에 하드코딩하지 않습니다.
 5. 하나의 PR은 하나의 Linear 이슈(`Fixes MSA-N`)와 1:1로 매핑되는 작은 단위를 유지합니다.
+- Linear 도구 중 `SubmitToolFeedback` 호출 금지
