@@ -1,8 +1,0 @@
-# 이 파일은 7교시/deploy-azure.yml 로 이동했습니다. 새 경로를 사용하세요.
-name: moved
-on: workflow_dispatch
-jobs:
-  moved:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "moved to 7교시/deploy-azure.yml"
