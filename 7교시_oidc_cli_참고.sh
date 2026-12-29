@@ -7,7 +7,7 @@ LOC="koreacentral"
 ID_NAME="id-harbor-github-oidc"
 APP_NAME="app-harbor-portal-demo"
 GH_ORG="ms-ai-en"
-GH_REPO="harbor-starter-kit"
+GH_REPO="lab-starter"
 
 # 1. 리소스 그룹 및 사용자 할당 관리 ID 생성
 az group create -n "$RG" -l "$LOC"

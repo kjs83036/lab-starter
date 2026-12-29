@@ -28,6 +28,17 @@ python -m harbor_portal.publish_gate docs/policies
 - `src/harbor_portal/publish_gate.py`: `HS-OPS-001` 4대 발행 차단 조건 검증기
 - `src/harbor_portal/calculators.py`: 복구 용량(`HS-POL-001`)·위약금(`HS-POL-002`) 결정론적 계산 모듈
 
+## 교시별 실습 파일 (루트)
+
+- `3교시_경계케이스_가이드.md`: 경계 케이스 가이드
+- `5교시_결함샘플_publish_gate_buggy.py`: 이중 리뷰 결함 샘플
+- `5교시_리뷰판정_기록양식.md`: 리뷰 판정 기록 양식
+- `7교시_deploy-azure.yml`: Azure 배포 워크플로 템플릿 (실습에서 `.github/workflows/`로 이동)
+- `7교시_oidc_cli_참고.sh`: OIDC 연결 참고 스크립트
+- `8교시_az_명령어/`: az 명령어 모음집
+- `8교시_팀협업규칙_체크리스트.md`: 팀 협업 규칙 체크리스트
+- `app.py`: Azure App Service 배포용 health 엔드포인트 앱 (시작 명령 `python app.py`)
+
 ## Linear 연동 규칙
 
 - 모든 PR 본문에 `Fixes MSA-XX`를 포함해 Linear 이슈 상태를 자동 전환합니다.
